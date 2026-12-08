@@ -81,7 +81,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1209"}, "freq": 1, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
-    {"id": "370Z_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow"}
+    {"id": "370Z_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow", "suggestedMetric": "massAirFlow"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "122B"}, "freq": 30, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
