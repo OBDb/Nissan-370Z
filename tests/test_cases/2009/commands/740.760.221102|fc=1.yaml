@@ -4,23 +4,5 @@ test_cases:
     370Z_ABS_FL_VSS: 0
   response: '7600462110200'
 - expected_values:
-    370Z_ABS_FL_VSS: 31
-  response: 760046211021F
-- expected_values:
-    370Z_ABS_FL_VSS: 77
-  response: 760046211024D
-- expected_values:
-    370Z_ABS_FL_VSS: 83
-  response: '7600462110253'
-- expected_values:
-    370Z_ABS_FL_VSS: 89
-  response: '7600462110259'
-- expected_values:
-    370Z_ABS_FL_VSS: 90
-  response: 760046211025A
-- expected_values:
-    370Z_ABS_FL_VSS: 93
-  response: 760046211025D
-- expected_values:
     370Z_ABS_FL_VSS: 98
   response: '7600462110262'

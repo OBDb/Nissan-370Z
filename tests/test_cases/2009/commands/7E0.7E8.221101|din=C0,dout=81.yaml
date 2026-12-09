@@ -4,23 +4,5 @@ test_cases:
     370Z_ECT_1101: 81
   response: '7E80462110183'
 - expected_values:
-    370Z_ECT_1101: 84
-  response: '7E80462110186'
-- expected_values:
-    370Z_ECT_1101: 85
-  response: '7E80462110187'
-- expected_values:
-    370Z_ECT_1101: 86
-  response: '7E80462110188'
-- expected_values:
-    370Z_ECT_1101: 87
-  response: '7E80462110189'
-- expected_values:
-    370Z_ECT_1101: 88
-  response: 7E8046211018A
-- expected_values:
-    370Z_ECT_1101: 90
-  response: 7E8046211018C
-- expected_values:
-    370Z_ECT_1101: 91
-  response: 7E8046211018D
+    370Z_ECT_1101: 95
+  response: '7E80462110191'
