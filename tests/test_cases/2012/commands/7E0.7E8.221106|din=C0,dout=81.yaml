@@ -1,17 +1,8 @@
 command_id: 7E0.7E8.221106|din=C0,dout=81
 test_cases:
 - expected_values:
-    370Z_IAT_1106: 49
-  response: '7E80462110663'
-- expected_values:
-    370Z_IAT_1106: 51
-  response: '7E80462110665'
-- expected_values:
-    370Z_IAT_1106: 62
-  response: '7E80462110670'
-- expected_values:
-    370Z_IAT_1106: 69
-  response: '7E80462110677'
+    370Z_IAT_1106: 10
+  response: 7E8046211063C
 - expected_values:
     370Z_IAT_1106: 70
   response: '7E80462110678'
