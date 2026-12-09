@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221125|din=C0,dout=81
+test_cases:
+- expected_values:
+    370Z_LTFT_B1_1125: -16
+  response: '7E80462112554'
+- expected_values:
+    370Z_LTFT_B1_1125: -15
+  response: '7E80462112555'

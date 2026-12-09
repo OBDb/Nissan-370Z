@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221210|din=C0,dout=81
+test_cases:
+- expected_values:
+    370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 0.625
+  response: "221210\n7E8 05 62 12 10 00 7D "
+- expected_values:
+    370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 0.555
+  response: 7E805621210006F
+- expected_values:
+    370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 0.605
+  response: '7E8056212100079'
+- expected_values:
+    370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 1.15
+  response: 7E80562121000E6
+- expected_values:
+    370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_2: 1.45
+  response: '7E8056212100122'

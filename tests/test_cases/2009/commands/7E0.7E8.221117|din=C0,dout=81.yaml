@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    370Z_LOAD_1117: 0
+  response: '7E80462111700'
+- expected_values:
+    370Z_LOAD_1117: 15.29412
+  response: '7E80462111727'
+- expected_values:
+    370Z_LOAD_1117: 20
+  response: '7E80462111733'
+- expected_values:
+    370Z_LOAD_1117: 20.39216
+  response: '7E80462111734'
+- expected_values:
+    370Z_LOAD_1117: 20.78431
+  response: '7E80462111735'
+- expected_values:
+    370Z_LOAD_1117: 27.05882
+  response: '7E80462111745'
