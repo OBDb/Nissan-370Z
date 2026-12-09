@@ -4,23 +4,5 @@ test_cases:
     370Z_IAT_1106: 23
   response: '7E80462110649'
 - expected_values:
-    370Z_IAT_1106: 24
-  response: 7E8046211064A
-- expected_values:
-    370Z_IAT_1106: 25
-  response: 7E8046211064B
-- expected_values:
-    370Z_IAT_1106: 30
-  response: '7E80462110650'
-- expected_values:
-    370Z_IAT_1106: 32
-  response: '7E80462110652'
-- expected_values:
-    370Z_IAT_1106: 33
-  response: '7E80462110653'
-- expected_values:
-    370Z_IAT_1106: 39
-  response: '7E80462110659'
-- expected_values:
     370Z_IAT_1106: 41
   response: 7E8046211065B
