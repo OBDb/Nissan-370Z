@@ -1,0 +1,32 @@
+command_id: 740.760.221105|fc=1
+test_cases:
+- expected_values:
+    370Z_ABS_RR_VSS: 0
+  response: '7600462110500'
+- expected_values:
+    370Z_ABS_RR_VSS: 32
+  response: '7600462110520'
+- expected_values:
+    370Z_ABS_RR_VSS: 80
+  response: '7600462110550'
+- expected_values:
+    370Z_ABS_RR_VSS: 85
+  response: '7600462110555'
+- expected_values:
+    370Z_ABS_RR_VSS: 87
+  response: '7600462110557'
+- expected_values:
+    370Z_ABS_RR_VSS: 92
+  response: 760046211055C
+- expected_values:
+    370Z_ABS_RR_VSS: 93
+  response: 760046211055D
+- expected_values:
+    370Z_ABS_RR_VSS: 94
+  response: 760046211055E
+- expected_values:
+    370Z_ABS_RR_VSS: 95
+  response: 760046211055F
+- expected_values:
+    370Z_ABS_RR_VSS: 103
+  response: '7600462110567'

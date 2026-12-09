@@ -3,19 +3,19 @@
     { "hdr": "7E0", "type": "engine" }
   ],
   "commands": [
-{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1102"}, "freq": 0.25, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1102"}, "freq": 0.25, "dbgfilter": { "years": [2010, 2011], "from": 2013 },
   "signals": [
     {"id": "370Z_ABS_FL_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1103"}, "freq": 0.25, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1103"}, "freq": 0.25, "dbgfilter": { "years": [2010, 2011], "from": 2013 },
   "signals": [
     {"id": "370Z_ABS_FR_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1104"}, "freq": 0.25, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1104"}, "freq": 0.25, "dbgfilter": { "years": [2010, 2011], "from": 2013 },
   "signals": [
     {"id": "370Z_ABS_RL_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1105"}, "freq": 0.25, "dbgfilter": { "to": 2011, "from": 2013 },
+{ "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "1105"}, "freq": 0.25, "dbgfilter": { "years": [2010, 2011], "from": 2013 },
   "signals": [
     {"id": "370Z_ABS_RR_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
   ]},

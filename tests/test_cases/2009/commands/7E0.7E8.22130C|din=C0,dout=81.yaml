@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     370Z_7E0_130C_RAW: 16485
   response: 7E80562130C4065
+- expected_values:
+    370Z_7E0_130C_RAW: 17509
+  response: 7E80562130C4465
