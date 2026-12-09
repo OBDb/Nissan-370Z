@@ -33,7 +33,7 @@
   ]},
 { "hdr": "743", "rax": "763", "fcm1": true, "cmd": {"21": "01"}, "freq": 30, "dbgfilter": { "years": [2010, 2011], "from": 2013 },
   "signals": [
-    {"id": "370Z_ODO_METER", "path": "Trips", "fmt": {"bix": 56, "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, meter group 1", "suggestedMetric": "odometer"}
+    {"id": "370Z_ODO_METER", "path": "Trips", "fmt": {"bix": 56, "len": 24, "max": 16777215, "unit": "miles" }, "name": "Odometer, meter group 1", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "797", "rax": "79A", "fcm1": true, "dbg": true, "cmd": {"22": "1155"}, "freq": 30,
   "signals": [
