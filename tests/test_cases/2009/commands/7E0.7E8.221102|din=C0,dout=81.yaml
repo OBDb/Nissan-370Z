@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221102|din=C0,dout=81
+test_cases:
+- expected_values:
+    370Z_7E0_1102_RAW: 0
+  response: "221102\n7E8 04 62 11 02 00 "
+- expected_values:
+    370Z_7E0_1102_RAW: 36
+  response: '7E8 04 62 11 02 24 '
+- expected_values:
+    370Z_7E0_1102_RAW: 39
+  response: '7E8 04 62 11 02 27 '
+- expected_values:
+    370Z_7E0_1102_RAW: 0
+  response: '7E80462110200'
+- expected_values:
+    370Z_7E0_1102_RAW: 80
+  response: '7E80462110250'

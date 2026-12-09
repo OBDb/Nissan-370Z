@@ -39,19 +39,19 @@
   "signals": [
     {"id": "370Z_RANGE_DISP", "path": "Trips", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometers" }, "name": "Range shown on the display", "suggestedMetric": "fuelRange"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1101"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1101"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_ECT_1101", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine coolant temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1102"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1102"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_7E0_1102_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 1102, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1103"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1103"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_VPWR_ECM", "path": "Battery", "fmt": { "len": 8, "max": 20.4, "mul": 0.08, "unit": "volts" }, "name": "Battery voltage, engine module"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1106"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1106"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_IAT_1106", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Intake air temperature"}
   ]},
@@ -67,11 +67,11 @@
   "signals": [
     {"id": "370Z_FUEL_T", "path": "Fuel", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1117"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1117"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_LOAD_1117", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Calculated load"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "111A"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "111A"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_DOWNSTREAM_OXYGEN_SNS_V", "path": "Battery", "fmt": { "len": 8, "max": 2.55, "div": 100, "unit": "volts" }, "name": "Downstream oxygen sensor voltage"}
   ]},
@@ -87,15 +87,15 @@
   "signals": [
     {"id": "370Z_AF_ADJ_B2", "path": "Fuel", "fmt": { "len": 8, "max": 155, "min": -100, "add": -100, "unit": "percent" }, "name": "Air/fuel ratio adjustment, bank 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1125"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1125"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_LTFT_B1_1125", "path": "Fuel", "fmt": { "len": 8, "max": 155, "min": -100, "add": -100, "unit": "percent" }, "name": "Long term fuel trim, bank 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "112D"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "112D"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_7E0_112D_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 112D, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "112E"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "112E"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_7E0_112E_RAW", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine read 112E, raw"}
   ]},
@@ -119,7 +119,7 @@
   "signals": [
     {"id": "370Z_CURRENT_RPM", "path": "Movement", "fmt": { "len": 16, "max": 819187, "mul": 25, "div": 2, "unit": "rpm" }, "name": "Current engine speed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1203"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1203"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_MIL_DIST", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance traveled with the MIL on"}
   ]},
@@ -139,19 +139,19 @@
   "signals": [
     {"id": "370Z_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow", "suggestedMetric": "massAirFlow"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "120D"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "120D"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_PEDAL_POTENTIOMETER_TRACK_1_V", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Pedal potentiometer track 1 voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "120E"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "120E"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_PEDAL_POTENTIOMETER_TRACK_2_V", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Pedal potentiometer track 2 voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "120F"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "120F"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_1", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Voltage measured throttle track 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1210"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1210"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_VOLTAGE_MEASURED_THROTTLE_TRACK_2", "path": "Battery", "fmt": { "len": 16, "max": 327.675, "div": 200, "unit": "volts" }, "name": "Voltage measured throttle track 2"}
   ]},
@@ -159,7 +159,7 @@
   "signals": [
     {"id": "370Z_CC_S", "path": "Cruise control", "fmt": { "len": 16, "max": 3686, "mul": 9, "div": 160, "unit": "kilometersPerHour" }, "name": "Cruise control set speed", "suggestedMetric": "cruiseSetSpeed"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1302"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1302"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_LOAD_SIG",             "path": "Engine", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Load signal"},
     {"id": "370Z_AIR_CONDITIONING_SIG", "path": "Engine", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "Air conditioning signal"},
@@ -168,7 +168,7 @@
     {"id": "370Z_STARTING",             "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Starting"},
     {"id": "370Z_MOTORIZED_THROTTLE",   "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Motorized throttle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "1304"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1304"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_COMPUTER_AFTER_IGNITION", "path": "Engine", "fmt": {          "len": 1, "max": 1, "unit": "offon" }, "name": "Computer + after ignition"},
     {"id": "370Z_HEATER_FAN_SWITCH",       "path": "Engine", "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "Heater fan switch"}
@@ -182,11 +182,11 @@
     {"id": "370Z_AC_COMP",        "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Air conditioning compressor"},
     {"id": "370Z_IDLE_CTRL_MODE", "path": "Engine", "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Idle control mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "130A"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "130A"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_7E0_130A_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130A, raw"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "130C"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "130C"}, "freq": 5, "dbgfilter": { "years": [2010], "from": 2013 },
   "signals": [
     {"id": "370Z_7E0_130C_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine read 130C, raw"}
   ]},

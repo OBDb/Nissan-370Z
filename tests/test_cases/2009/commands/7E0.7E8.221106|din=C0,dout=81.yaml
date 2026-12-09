@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221106|din=C0,dout=81
+test_cases:
+- expected_values:
+    370Z_IAT_1106: 23
+  response: '7E80462110649'
+- expected_values:
+    370Z_IAT_1106: 24
+  response: 7E8046211064A
