@@ -1,5 +1,11 @@
 command_id: 7E0.7E8.22120D|din=C0,dout=81
 test_cases:
 - expected_values:
-    370Z_PEDAL_POTENTIOMETER_TRACK_1_V: 0.73
-  response: 7E80562120D0092
+    370Z_PEDAL_POTENTIOMETER_TRACK_1_V: 0.7
+  response: 7E80562120D008C
+- expected_values:
+    370Z_PEDAL_POTENTIOMETER_TRACK_1_V: 1.23
+  response: 7E80562120D00F6
+- expected_values:
+    370Z_PEDAL_POTENTIOMETER_TRACK_1_V: 2.615
+  response: 7E80562120D020B

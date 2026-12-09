@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     370Z_7E0_112E_RAW: 0
   response: 7E80462112E00
+- expected_values:
+    370Z_7E0_112E_RAW: 4
+  response: 7E80462112E04
