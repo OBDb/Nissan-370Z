@@ -16,8 +16,8 @@ test_cases:
     010F
     7E803410F60
 - expected_values:
-    IAT: 7
-  response: 7E803410F2F
+    IAT: 6
+  response: 7E803410F2E
 - expected_values:
     IAT: 84
   response: 7E803410F7C
