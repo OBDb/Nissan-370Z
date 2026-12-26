@@ -21,8 +21,8 @@ test_cases:
     012F
     7E803412FE2
 - expected_values:
-    FLI: 23.92157
-  response: 7E803412F3D
+    FLI: 23.52941
+  response: 7E803412F3C
 - expected_values:
     FLI: 100
   response: 7E803412FFF
